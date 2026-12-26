@@ -1,3 +1,3 @@
-version=6.5.1
+version=6.5.2
 date=2026-12-27
-notes=New stairs (straight, L, U, spiral, free path), column grid, and furniture library. Cleaner U-stair, interactive free-path picking, and a section for every shape. Manual install (no setup file).
+notes=Same features as 6.5.1 with a cleaner, fully-labelled installer to reduce antivirus false positives.
