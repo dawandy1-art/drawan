@@ -1,6 +1,6 @@
 # Drawan
 
-Drawing tools for AutoCAD 2021 to 2027 on Windows: steel sections, plates, bolts and anchors, base plates, concrete, plumbing, electrical, labels and welds. Not for AutoCAD LT.
+Drawing tools for AutoCAD 2021 to 2027 on Windows: steel sections, plates, bolts and anchors, base plates, concrete, walls, doors, windows and rooms, plumbing, electrical, labels and welds. Not for AutoCAD LT.
 
 **[Download Drawan](https://github.com/dawandy1-art/drawan/raw/main/Drawan.zip)**
 
