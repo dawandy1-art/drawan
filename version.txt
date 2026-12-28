@@ -1,3 +1,3 @@
-version=6.5.2
-date=2026-12-27
-notes=Same features as 6.5.1 with a cleaner, fully-labelled installer to reduce antivirus false positives.
+version=6.5.3
+date=2026-12-28
+notes=Multi-select Edit for all tools (change many objects at once, keeping each one's size). Base plate: anchor hook and thread length, edge distance is now a warning. Plumbing: service chosen first, material and fittings per service, PPR water fittings with threaded elbow/tee/Y, tap, mixer and stop end, uPVC drainage bends and branches at standard angles.
