@@ -1,3 +1,3 @@
-version=6.5.4
+version=6.5.5
 date=2026-12-28
-notes=Schedules: choose All in drawing or Pick objects for any table, and update all tables or only the ones you select. Pipes: new Bends option snaps water and drainage runs to the real fitting angles (standard by default), or draw free.
+notes=Plumbing fittings now use a Manufacturer field (Al-Amal / Al-Sharif by default) with the catalogue's real sizes, socket dimensions and shapes for PPR and uPVC; drainage gains a 90 degree bend alongside 87.5. Choose Standard for the generic proportions.
